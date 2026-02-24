@@ -227,7 +227,8 @@ Document3 Sample text with different words
 ```
 ## Obtained Output: 
 
-```text
+**Output from `small_dataset.txt`**
+```
 "Document1, Document2 Similarity: 0.18"
 "Document1, Document3 Similarity: 0.20"
 "Document2, Document3 Similarity: 0.10"
