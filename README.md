@@ -1,8 +1,8 @@
 # Assignment 2: Document Similarity using MapReduce
 
-**Name:** 
+**Name: Shivansh Tripathi** 
 
-**Student ID:** 
+**Student ID: 801490960** 
 
 ## Approach and Implementation
 
